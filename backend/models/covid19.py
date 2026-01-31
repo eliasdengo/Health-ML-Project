@@ -1,0 +1,23 @@
+from pydantic import BaseModel, Field
+# Pydantic model for input data
+class CovidSymptoms(BaseModel):
+    breathing_problem: int = Field(..., ge=0, le=1, description="Breathing problem (0=No, 1=Yes)")
+    fever: int = Field(..., ge=0, le=1, description="Fever (0=No, 1=Yes)")
+    dry_cough: int = Field(..., ge=0, le=1, description="Dry cough (0=No, 1=Yes)")
+    sore_throat: int = Field(..., ge=0, le=1, description="Sore throat (0=No, 1=Yes)")
+    running_nose: int = Field(..., ge=0, le=1, description="Running nose (0=No, 1=Yes)")
+    asthma: int = Field(..., ge=0, le=1, description="Asthma (0=No, 1=Yes)")
+    chronic_lung_disease: int = Field(..., ge=0, le=1, description="Chronic lung disease (0=No, 1=Yes)")
+    headache: int = Field(..., ge=0, le=1, description="Headache (0=No, 1=Yes)")
+    heart_disease: int = Field(..., ge=0, le=1, description="Heart disease (0=No, 1=Yes)")
+    diabetes: int = Field(..., ge=0, le=1, description="Diabetes (0=No, 1=Yes)")
+    hyper_tension: int = Field(..., ge=0, le=1, description="Hypertension (0=No, 1=Yes)")
+    fatigue: int = Field(..., ge=0, le=1, description="Fatigue (0=No, 1=Yes)")
+    gastrointestinal: int = Field(..., ge=0, le=1, description="Gastrointestinal issues (0=No, 1=Yes)")
+    abroad_travel: int = Field(..., ge=0, le=1, description="Recent abroad travel (0=No, 1=Yes)")
+    contact_with_covid_patient: int = Field(..., ge=0, le=1, description="Contact with COVID patient (0=No, 1=Yes)")
+    attended_large_gathering: int = Field(..., ge=0, le=1, description="Attended large gathering (0=No, 1=Yes)")
+    visited_public_exposed_places: int = Field(..., ge=0, le=1, description="Visited public exposed places (0=No, 1=Yes)")
+    family_working_in_public_exposed_places: int = Field(..., ge=0, le=1, description="Family working in public exposed places (0=No, 1=Yes)")
+    wearing_masks: int = Field(..., ge=0, le=1, description="Regularly wearing masks (0=No, 1=Yes)")
+    sanitization_from_market: int = Field(..., ge=0, le=1, description="Sanitization from market (0=No, 1=Yes)")
